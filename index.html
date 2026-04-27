@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Permet au site d'être responsive sur mobile -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+
+  <!-- Police Google Fonts : DM Sans (corps) + DM Serif Display (titres) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Fichier CSS global -->
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+
+  <!-- Div racine : React va injecter toute l'application ici -->
+  <div id="root"></div>
+
+  <!-- Babel transforme le JSX en JavaScript standard dans le navigateur (dev only) -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- React 18 : bibliothèque principale -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+
+  <!-- ReactDOM : permet de monter React dans le DOM HTML -->
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+  <!-- Notre application principale (type="text/babel" = Babel le compile) -->
+  <script type="text/babel" src="src/App.jsx"></script>
+</body>
+</html>
